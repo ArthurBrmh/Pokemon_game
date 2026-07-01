@@ -10,16 +10,35 @@ public class Pokemon {
     //reduces the amount of incoming damage the pokemon receives
     private int speed;
     //decides who goes first
+    private Type primaryType;
 
     //Constructor for the pokemon variables
-    public Pokemon(String name, int currentHp, int attack ,int defence, int maxHp, int speed){
+    public Pokemon(String name,int maxHp ,int attack,int defence , int speed, Type type){
         this.name = name;
         //gets name from the attributes of the object and assigns it name
         this.currentHp = maxHp;
         //gets current Hp and sets it to max hp
-        this.defence = defence;
-        this.currentHp = currentHp;
         this.attack = attack;
+        this.defence = defence;
+        this.maxHp = maxHp;
         this.speed = speed;
+        this.primaryType = type;
+
+    }
+    public int takeDamage(int amount){
+        currentHp = currentHp - amount;
+        if (currentHp <= 0){currentHp = 0;}
+        return currentHp;
+
+    }
+    public boolean isFainted(){
+        return currentHp <= 0;
+    }
+
+    public String getName() {
+        return name;
+    }
+    public int getAttack(){
+        return attack;
     }
 }
