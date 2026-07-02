@@ -23,8 +23,10 @@ public class Battle {
        int a = attacker.getAttack();
        int d = defender.getDefence();
        int p = move.getPower();
+       double multiplier = chart[move.getType().ordinal()][defender.getPrimaryType().ordinal()];
+       //double for the multiplier using the chart look up table
 
-       double damage = ((double) a / d) * p;
+       double damage = (((double) a / d) * p) *multiplier;
        return (int)Math.round(damage);
     }
 }

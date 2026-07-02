@@ -3,7 +3,7 @@ public class Move {
     private int power;
     private Type type ;
 
-    public Move(String name, int power, Type type){
+    public Move(String name, int power, Type type ){
         this.name = name;
         this.power = power;
         this.type = type;
