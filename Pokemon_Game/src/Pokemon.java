@@ -41,4 +41,19 @@ public class Pokemon {
     public int getAttack(){
         return attack;
     }
+    public int getMaxHp(){
+        return maxHp;
+    }
+    public Type getPrimaryType(){
+        return primaryType;
+    }
+    public int getDefence(){
+        return defence;
+    }
+    public int getCurrentHp(){
+        return currentHp;
+    }
+    public int getSpeed(){
+        return speed;
+    }
 }
